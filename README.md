@@ -1,2 +1,11 @@
-# who_is_gplt02
-Some stuff you should know about me
+# about me
+
+### Some stuff I believe you should know about me:
+
+- working in finance
+
+- love playing tennis
+
+- weirdo
+
+- trying to get rich
